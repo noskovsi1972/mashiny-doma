@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Машины нашего дома</string>
+    <string name="scan">Сканировать номер</string>
+    <string name="hint_query">Номер авто или № квартиры</string>
+    <string name="find">Найти</string>
+</resources>
